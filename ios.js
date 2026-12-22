@@ -13,7 +13,7 @@ document.querySelector('meta[name=viewport]').content = 'width=device-width,init
 const st = document.createElement('style'); // chữ trong ô nhập từ 16px trở lên thì iOS không tự phóng to màn hình
 st.textContent = `body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 input,select,textarea,#dlg input,#dlg select{font-size:16px}button,label,.pg,summary{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
-@media(max-width:800px){#cam{padding:calc(10px + env(safe-area-inset-top)) 10px calc(10px + env(safe-area-inset-bottom))}.text aside{padding-bottom:env(safe-area-inset-bottom)}}`;
+@media(max-width:800px){#cam{padding:calc(10px + env(safe-area-inset-top)) 10px calc(10px + env(safe-area-inset-bottom))}.text aside{padding-bottom:env(safe-area-inset-bottom)}dialog.big{padding:calc(10px + env(safe-area-inset-top)) 10px calc(10px + env(safe-area-inset-bottom))}}`;
 document.head.append(st);
 if (navigator.storage?.persist) navigator.storage.persist().catch(() => { });
 if (!app && !(web && navigator.canShare)) return; // mở trong khung khác thì giữ cách tải file sẵn có
